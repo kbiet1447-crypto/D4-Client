@@ -1,4 +1,3 @@
-
 name: Build HOANG CLIENT
 
 on:
@@ -21,10 +20,4 @@ jobs:
           java-version: '21'
 
       - name: Build mod
-        run: chmod +x gradlew && ./gradlew build
-
-      - name: Luu file JAR
-        uses: actions/upload-artifact@v4
-        with:
-          name: HOANG-CLIENT
-          path: build/libs/*.jar
+        run: chmod +x gradlew && ./
